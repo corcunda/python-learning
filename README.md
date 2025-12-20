@@ -16,7 +16,7 @@ docker-compose up --build -d
 ### 2. Access the container to test files
 
 ```bash
-docker-compose exec python-app bash
+docker-compose exec python-learning bash
 ```
 
 Inside the container:
